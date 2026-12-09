@@ -17,3 +17,14 @@
 ## 验证
 
 安装 Node.js 后，可运行 `node tests/bomb.test.js`、`node tests/stability.test.js`、`node tests/gameplay.test.js`、`node tests/physics.test.js` 和 `node tests/leaderboard.test.js`。
+
+
+## 支持项目
+
+如果这个项目对您有帮助，欢迎自愿支持我对本项目的开发和维护。
+
+![Bitcoin 打赏二维码](assets/bitcoin-support.png)
+
+Bitcoin 地址：`bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
+
+[使用 Bitcoin 钱包打赏](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
